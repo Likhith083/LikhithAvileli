@@ -8,7 +8,13 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
+  // Enable static export for GitHub Pages
+  output: 'export',
+  // Set base path for GitHub Pages (your repo name)
+  basePath: '/LikhithAvileli',
+  // Disable image optimization for static export
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -18,6 +24,8 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Ensure trailing slashes for GitHub Pages
+  trailingSlash: true,
 };
 
 export default nextConfig;
